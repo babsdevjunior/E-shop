@@ -192,3 +192,71 @@ span{
     width: fit-content;
     border: 1px solid var(--gris-clair);
 }
+
+/* produits */
+.produits{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 40px 80px;
+}
+
+.product-grid{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+    border-radius: 15px;
+}
+
+.product-card{
+    background-color: var(--blanche);
+    padding: 20px;
+    border-radius: inherit;
+    box-shadow: 0 0 4px darkgray;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.product-grid .img1{
+    background: url(images/Refrigérateur\ 2\ portes\ -\ 260L.jpg) no-repeat center center/cover;
+    height: 200px;
+    padding: 10px;
+    border-radius: inherit;
+}
+.product-grid .img2{
+    background: url(images/Machine\ à\ laver\ -\ 8kg.jpg) no-repeat center center/cover;
+    height: 200px;
+    padding: 10px;
+    border-radius: inherit;
+}
+.product-grid .img3{
+    background: url(images/Micro-ondes\ -\ 25L.jpg) no-repeat center center/cover;
+    height: 200px;
+    padding: 10px;
+    border-radius: inherit;
+}
+.product-grid .img4{
+    background: url(images/Blender\ -\ 600W.jpg) no-repeat center center/cover;
+    height: 200px;
+    padding: 10px;
+    border-radius: inherit;
+}
+.product-grid .img5{
+    background: url(images/Asplrateur\ compact.jpg) no-repeat center center/cover;
+    height: 200px;
+    padding: 10px;
+    border-radius: inherit;
+}
+.product-grid .img6{
+    background: url(images/Bouilloire\ -\ 1.7L.jpg) no-repeat center center/cover;
+    height: 200px;
+    padding: 10px;
+    border-radius: inherit;
+}
+
+.product-footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
