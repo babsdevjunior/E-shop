@@ -296,3 +296,63 @@ span {
   border-radius: inherit;
   font-size: 18px;
 }
+
+/* Contact */
+.contact {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 40px 80px;
+}
+
+.contact-grid {
+  display: flex;
+  gap: 20px;
+  align-items: stretch;
+  border-radius: 15px;
+  margin-top: 15px;
+}
+
+.form-message {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 50%;
+  background-color: var(--blanche);
+  padding: 20px;
+  border-radius: inherit;
+  box-shadow: 0 0 4px darkgray;
+}
+
+.form-message .btn {
+  width: fit-content;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 50%;
+  background-color: var(--blanche);
+  padding: 20px;
+  border-radius: inherit;
+  box-shadow: 0 0 4px darkgray;
+}
+
+.contact-form input {
+  padding: 10px;
+  border-radius: inherit;
+  border: 1px solid var(--gris);
+}
+
+.contact-form textarea {
+  padding: 10px;
+  border-radius: inherit;
+  border: 1px solid var(--gris);
+  min-height: 100px;
+  resize: vertical;
+}
+
+.contact-form button {
+  cursor: pointer;
+}
